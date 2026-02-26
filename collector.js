@@ -1,7 +1,7 @@
 
 let session_id = generateSessionId();
 let collection = [];
-let host_address = 'http://localhost:3000';	
+let host_address = 'https://bytedef.com/collect';	
 
 console.log("Collection script started..")
 
